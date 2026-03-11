@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --tracker-bg: #fbf5ef;
+  --tracker-brown: #3d2914;
+  --tracker-orange: #a65c2e;
+  --tracker-red: #b91c1c;
+}
+
+body {
+  background-color: var(--tracker-bg);
+  color: var(--tracker-brown);
+}
